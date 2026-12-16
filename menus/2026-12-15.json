@@ -137,37 +137,36 @@
             }
           },
           {
-            "id": "36837576",
-            "name": "country breakfast potatoes",
+            "id": "37033213",
+            "name": "tater tots",
             "description": "",
             "diet": [
-              "Vegan",
-              "Made without Gluten-Containing Ingredients"
+              "Vegetarian"
             ],
             "nutrition": {
               "calories": {
                 "label": "Calories",
-                "value": "90",
+                "value": "390",
                 "unit": ""
               },
               "servingSize": {
                 "label": "Serving Size",
-                "value": "3.1",
+                "value": "4.2",
                 "unit": "oz"
               },
               "fatContent": {
                 "label": "Total Fat",
-                "value": "1.5",
+                "value": "34",
                 "unit": "g"
               },
               "saturatedFatContent": {
                 "label": "Saturated Fat",
-                "value": "0",
+                "value": "3",
                 "unit": "g"
               },
               "transFatContent": {
                 "label": "Trans Fat",
-                "value": "0",
+                "value": "0.5",
                 "unit": "g"
               },
               "cholesterolContent": {
@@ -177,12 +176,12 @@
               },
               "sodiumContent": {
                 "label": "Sodium",
-                "value": "70",
+                "value": "2500",
                 "unit": "mg"
               },
               "carbohydrateContent": {
                 "label": "Total Carbohydrate",
-                "value": "18",
+                "value": "19",
                 "unit": "g"
               },
               "fiberContent": {
@@ -192,12 +191,12 @@
               },
               "sugarContent": {
                 "label": "Sugars",
-                "value": "1",
+                "value": "0",
                 "unit": "g"
               },
               "proteinContent": {
                 "label": "Protein",
-                "value": "2",
+                "value": "1",
                 "unit": "g"
               }
             }
@@ -3023,6 +3022,72 @@
               "proteinContent": {
                 "label": "Protein",
                 "value": "4",
+                "unit": "g"
+              }
+            }
+          },
+          {
+            "id": "37032418",
+            "name": "country breakfast potatoes",
+            "description": "",
+            "diet": [
+              "Vegan",
+              "Made without Gluten-Containing Ingredients"
+            ],
+            "nutrition": {
+              "calories": {
+                "label": "Calories",
+                "value": "90",
+                "unit": ""
+              },
+              "servingSize": {
+                "label": "Serving Size",
+                "value": "3.1",
+                "unit": "oz"
+              },
+              "fatContent": {
+                "label": "Total Fat",
+                "value": "1.5",
+                "unit": "g"
+              },
+              "saturatedFatContent": {
+                "label": "Saturated Fat",
+                "value": "0",
+                "unit": "g"
+              },
+              "transFatContent": {
+                "label": "Trans Fat",
+                "value": "0",
+                "unit": "g"
+              },
+              "cholesterolContent": {
+                "label": "Cholesterol",
+                "value": "0",
+                "unit": "mg"
+              },
+              "sodiumContent": {
+                "label": "Sodium",
+                "value": "70",
+                "unit": "mg"
+              },
+              "carbohydrateContent": {
+                "label": "Total Carbohydrate",
+                "value": "18",
+                "unit": "g"
+              },
+              "fiberContent": {
+                "label": "Dietary Fiber",
+                "value": "1",
+                "unit": "g"
+              },
+              "sugarContent": {
+                "label": "Sugars",
+                "value": "1",
+                "unit": "g"
+              },
+              "proteinContent": {
+                "label": "Protein",
+                "value": "2",
                 "unit": "g"
               }
             }
@@ -10235,7 +10300,9 @@
             "id": "36891318",
             "name": "cajun chicken and sausage stew",
             "description": "",
-            "diet": [],
+            "diet": [
+              "Made without Gluten-Containing Ingredients"
+            ],
             "nutrition": {
               "calories": {
                 "label": "Calories",
@@ -10361,8 +10428,8 @@
             }
           },
           {
-            "id": "36891327",
-            "name": "roasted green beans",
+            "id": "37033771",
+            "name": "steamed green beans",
             "description": "",
             "diet": [
               "Vegan",
@@ -10371,17 +10438,17 @@
             "nutrition": {
               "calories": {
                 "label": "Calories",
-                "value": "50",
+                "value": "60",
                 "unit": ""
               },
               "servingSize": {
                 "label": "Serving Size",
-                "value": "3.4",
+                "value": "6.5",
                 "unit": "oz"
               },
               "fatContent": {
                 "label": "Total Fat",
-                "value": "2.5",
+                "value": "0.5",
                 "unit": "g"
               },
               "saturatedFatContent": {
@@ -10401,27 +10468,27 @@
               },
               "sodiumContent": {
                 "label": "Sodium",
-                "value": "90",
+                "value": "0",
                 "unit": "mg"
               },
               "carbohydrateContent": {
                 "label": "Total Carbohydrate",
-                "value": "7",
+                "value": "15",
                 "unit": "g"
               },
               "fiberContent": {
                 "label": "Dietary Fiber",
-                "value": "3",
+                "value": "6",
                 "unit": "g"
               },
               "sugarContent": {
                 "label": "Sugars",
-                "value": "3",
+                "value": "7",
                 "unit": "g"
               },
               "proteinContent": {
                 "label": "Protein",
-                "value": "2",
+                "value": "3",
                 "unit": "g"
               }
             }
@@ -12315,7 +12382,7 @@
           {
             "id": "36585536",
             "name": "bourbon molasses chicken",
-            "description": "",
+            "description": "*contains fish sauce and butter",
             "diet": [],
             "nutrition": {
               "calories": {
@@ -12441,8 +12508,8 @@
             }
           },
           {
-            "id": "36585887",
-            "name": "crispy roasted brussels sprouts with carrots",
+            "id": "37033804",
+            "name": "steamed corn",
             "description": "",
             "diet": [
               "Vegan",
@@ -12451,17 +12518,17 @@
             "nutrition": {
               "calories": {
                 "label": "Calories",
-                "value": "110",
+                "value": "160",
                 "unit": ""
               },
               "servingSize": {
                 "label": "Serving Size",
-                "value": "9.1",
+                "value": "6.0",
                 "unit": "oz"
               },
               "fatContent": {
                 "label": "Total Fat",
-                "value": "2",
+                "value": "2.5",
                 "unit": "g"
               },
               "saturatedFatContent": {
@@ -12481,27 +12548,27 @@
               },
               "sodiumContent": {
                 "label": "Sodium",
-                "value": "990",
+                "value": "0",
                 "unit": "mg"
               },
               "carbohydrateContent": {
                 "label": "Total Carbohydrate",
-                "value": "22",
+                "value": "36",
                 "unit": "g"
               },
               "fiberContent": {
                 "label": "Dietary Fiber",
-                "value": "7",
+                "value": "4",
                 "unit": "g"
               },
               "sugarContent": {
                 "label": "Sugars",
-                "value": "4",
+                "value": "8",
                 "unit": "g"
               },
               "proteinContent": {
                 "label": "Protein",
-                "value": "7",
+                "value": "6",
                 "unit": "g"
               }
             }
@@ -13152,6 +13219,26 @@
                 "unit": "g"
               }
             }
+          }
+        ],
+        "kettles": [
+          {
+            "id": "37033815",
+            "name": "creamy noodle and vegetable",
+            "description": "",
+            "diet": [
+              "Vegetarian"
+            ],
+            "nutrition": {}
+          },
+          {
+            "id": "37033834",
+            "name": "soy sesame  chicken and rice",
+            "description": "",
+            "diet": [
+              "Made without Gluten-Containing Ingredients"
+            ],
+            "nutrition": {}
           }
         ],
         "spa waters": [
@@ -27946,8 +28033,8 @@
             }
           },
           {
-            "id": "36653631",
-            "name": "adobe pulled pork",
+            "id": "37051629",
+            "name": "italian beef",
             "description": "",
             "diet": [
               "Made without Gluten-Containing Ingredients"
@@ -27955,22 +28042,22 @@
             "nutrition": {
               "calories": {
                 "label": "Calories",
-                "value": "440",
+                "value": "280",
                 "unit": ""
               },
               "servingSize": {
                 "label": "Serving Size",
-                "value": "6.7",
+                "value": "6.3",
                 "unit": "oz"
               },
               "fatContent": {
                 "label": "Total Fat",
-                "value": "28",
+                "value": "13",
                 "unit": "g"
               },
               "saturatedFatContent": {
                 "label": "Saturated Fat",
-                "value": "13",
+                "value": "5",
                 "unit": "g"
               },
               "transFatContent": {
@@ -27980,32 +28067,32 @@
               },
               "cholesterolContent": {
                 "label": "Cholesterol",
-                "value": "160",
+                "value": "110",
                 "unit": "mg"
               },
               "sodiumContent": {
                 "label": "Sodium",
-                "value": "430",
+                "value": "760",
                 "unit": "mg"
               },
               "carbohydrateContent": {
                 "label": "Total Carbohydrate",
-                "value": "4",
+                "value": "1",
                 "unit": "g"
               },
               "fiberContent": {
                 "label": "Dietary Fiber",
-                "value": "< 1",
+                "value": "0",
                 "unit": "g"
               },
               "sugarContent": {
                 "label": "Sugars",
-                "value": "1",
+                "value": "0",
                 "unit": "g"
               },
               "proteinContent": {
                 "label": "Protein",
-                "value": "42",
+                "value": "37",
                 "unit": "g"
               }
             }
@@ -28077,8 +28164,8 @@
             }
           },
           {
-            "id": "36653633",
-            "name": "steamed fresh broccoli",
+            "id": "37045345",
+            "name": "steamed peas",
             "description": "",
             "diet": [
               "Vegan",
@@ -28087,12 +28174,12 @@
             "nutrition": {
               "calories": {
                 "label": "Calories",
-                "value": "45",
+                "value": "70",
                 "unit": ""
               },
               "servingSize": {
                 "label": "Serving Size",
-                "value": "4.5",
+                "value": "3.0",
                 "unit": "oz"
               },
               "fatContent": {
@@ -28117,22 +28204,22 @@
               },
               "sodiumContent": {
                 "label": "Sodium",
-                "value": "40",
+                "value": "60",
                 "unit": "mg"
               },
               "carbohydrateContent": {
                 "label": "Total Carbohydrate",
-                "value": "8",
+                "value": "12",
                 "unit": "g"
               },
               "fiberContent": {
                 "label": "Dietary Fiber",
-                "value": "3",
+                "value": "4",
                 "unit": "g"
               },
               "sugarContent": {
                 "label": "Sugars",
-                "value": "2",
+                "value": "4",
                 "unit": "g"
               },
               "proteinContent": {
@@ -29892,6 +29979,72 @@
               "proteinContent": {
                 "label": "Protein",
                 "value": "6",
+                "unit": "g"
+              }
+            }
+          },
+          {
+            "id": "37050034",
+            "name": "steamed carrot",
+            "description": "",
+            "diet": [
+              "Vegan",
+              "Made without Gluten-Containing Ingredients"
+            ],
+            "nutrition": {
+              "calories": {
+                "label": "Calories",
+                "value": "45",
+                "unit": ""
+              },
+              "servingSize": {
+                "label": "Serving Size",
+                "value": "4.0",
+                "unit": "oz"
+              },
+              "fatContent": {
+                "label": "Total Fat",
+                "value": "0",
+                "unit": "g"
+              },
+              "saturatedFatContent": {
+                "label": "Saturated Fat",
+                "value": "0",
+                "unit": "g"
+              },
+              "transFatContent": {
+                "label": "Trans Fat",
+                "value": "0",
+                "unit": "g"
+              },
+              "cholesterolContent": {
+                "label": "Cholesterol",
+                "value": "0",
+                "unit": "mg"
+              },
+              "sodiumContent": {
+                "label": "Sodium",
+                "value": "80",
+                "unit": "mg"
+              },
+              "carbohydrateContent": {
+                "label": "Total Carbohydrate",
+                "value": "11",
+                "unit": "g"
+              },
+              "fiberContent": {
+                "label": "Dietary Fiber",
+                "value": "3",
+                "unit": "g"
+              },
+              "sugarContent": {
+                "label": "Sugars",
+                "value": "5",
+                "unit": "g"
+              },
+              "proteinContent": {
+                "label": "Protein",
+                "value": "1",
                 "unit": "g"
               }
             }
@@ -44954,6 +45107,117 @@
         "sub_station_order": "",
         "monotony": {}
       },
+      "37032418": {
+        "id": "37032418",
+        "label": "country breakfast potatoes",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "83200158",
+              "recipe_name": "country breakfast potatoes"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "4": "Vegan",
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0002-0004": {
+            "id": "4",
+            "label": "Vegan"
+          },
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10277",
+        "station": "<strong>@sizzle</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "90",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "3.1",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "1.5",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "0",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "70",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "18",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "1",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "1",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "2",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
       "36838515": {
         "id": "36838515",
         "label": "Gunthorp Farms sausage gravy",
@@ -45043,6 +45307,117 @@
           "proteinContent": {
             "label": "Protein",
             "value": "3",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36837568": {
+        "id": "36837568",
+        "label": "scrambled eggs",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "81501498",
+              "recipe_name": "scrambled eggs"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "1": "Vegetarian",
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0001-0001": {
+            "id": "1",
+            "label": "Vegetarian"
+          },
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10284",
+        "station": "<strong>@rise</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "90",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "1.7",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "7",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "2",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "170",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "60",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "0",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "0",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "0",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "6",
             "unit": "g"
           }
         },
@@ -45149,6 +45524,435 @@
           "proteinContent": {
             "label": "Protein",
             "value": "5",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36837575": {
+        "id": "36837575",
+        "label": "pork sausage patty",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "76680",
+              "recipe_name": "pork sausage"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10284",
+        "station": "<strong>@rise</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "90",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "1.0",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "7",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "2.5",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "25",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "230",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "< 1",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "0",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "0",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "5",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "37033213": {
+        "id": "37033213",
+        "label": "tater tots",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "83161476",
+              "recipe_name": "tater tots"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "1": "Vegetarian"
+        },
+        "ordered_cor_icon": {
+          "0001-0001": {
+            "id": "1",
+            "label": "Vegetarian"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10284",
+        "station": "<strong>@rise</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "390",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "4.2",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "34",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "3",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0.5",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "0",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "2500",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "19",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "1",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "0",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "1",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36837594": {
+        "id": "36837594",
+        "label": "tofu curry scramble",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "72446528",
+              "recipe_name": "tofu curry scramble"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "4": "Vegan",
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0002-0004": {
+            "id": "4",
+            "label": "Vegan"
+          },
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10284",
+        "station": "<strong>@rise</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "70",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "5.0",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "3.5",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "0",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "35",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "6",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "2",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "2",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "6",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36837578": {
+        "id": "36837578",
+        "label": "blueberry banana oat milk smoothie",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "82055971",
+              "recipe_name": "blueberry banana oat milk smoothie"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "4": "Vegan"
+        },
+        "ordered_cor_icon": {
+          "0002-0004": {
+            "id": "4",
+            "label": "Vegan"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10284",
+        "station": "<strong>@rise</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "290",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "16.1",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "3.5",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "0",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "115",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "65",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "8",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "45",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "6",
             "unit": "g"
           }
         },
@@ -45371,117 +46175,6 @@
         "sub_station_order": "",
         "monotony": {}
       },
-      "36837568": {
-        "id": "36837568",
-        "label": "scrambled eggs",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "81501498",
-              "recipe_name": "scrambled eggs"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "1": "Vegetarian",
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0001-0001": {
-            "id": "1",
-            "label": "Vegetarian"
-          },
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "10284",
-        "station": "<strong>@rise</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "90",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "1.7",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "7",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "2",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "170",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "60",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "0",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "0",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "0",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "6",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
       "36837527": {
         "id": "36837527",
         "label": "caramel sauce",
@@ -45578,112 +46271,6 @@
           "proteinContent": {
             "label": "Protein",
             "value": "1",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36837575": {
-        "id": "36837575",
-        "label": "pork sausage patty",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "76680",
-              "recipe_name": "pork sausage"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "10284",
-        "station": "<strong>@rise</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "90",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "1.0",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "7",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "2.5",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "25",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "230",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "< 1",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "0",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "0",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "5",
             "unit": "g"
           }
         },
@@ -45901,334 +46488,6 @@
           "proteinContent": {
             "label": "Protein",
             "value": "8",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36837576": {
-        "id": "36837576",
-        "label": "country breakfast potatoes",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "83200158",
-              "recipe_name": "country breakfast potatoes"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "4": "Vegan",
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0002-0004": {
-            "id": "4",
-            "label": "Vegan"
-          },
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "10284",
-        "station": "<strong>@rise</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "90",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "3.1",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "1.5",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "0",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "70",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "18",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "1",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "1",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "2",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36837594": {
-        "id": "36837594",
-        "label": "tofu curry scramble",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "72446528",
-              "recipe_name": "tofu curry scramble"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "4": "Vegan",
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0002-0004": {
-            "id": "4",
-            "label": "Vegan"
-          },
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "10284",
-        "station": "<strong>@rise</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "70",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "5.0",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "3.5",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "0",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "35",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "6",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "2",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "2",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "6",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36837578": {
-        "id": "36837578",
-        "label": "blueberry banana oat milk smoothie",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "82055971",
-              "recipe_name": "blueberry banana oat milk smoothie"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "4": "Vegan"
-        },
-        "ordered_cor_icon": {
-          "0002-0004": {
-            "id": "4",
-            "label": "Vegan"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "10284",
-        "station": "<strong>@rise</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "290",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "16.1",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "3.5",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "0",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "115",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "65",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "8",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "45",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "6",
             "unit": "g"
           }
         },
@@ -61101,6 +61360,317 @@
         "sub_station_order": "45",
         "monotony": {}
       },
+      "36585536": {
+        "id": "36585536",
+        "label": "bourbon molasses chicken",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "48191",
+              "recipe_name": "bourbon molasses chicken"
+            }
+          ],
+          "sides": []
+        },
+        "description": "*contains fish sauce and butter",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": [],
+        "ordered_cor_icon": [],
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10276",
+        "station": "<strong>@rosies favorites</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "410",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "7.1",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "17",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "6",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "95",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "810",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "31",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "0",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "27",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "27",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36891318": {
+        "id": "36891318",
+        "label": "cajun chicken and sausage stew",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "87541807",
+              "recipe_name": "cajun chicken and sausage stew"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "12415",
+        "station": "<strong>@global</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "260",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "12.0",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "13",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "4",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "110",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "300",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "15",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "4",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "7",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "23",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36585081": {
+        "id": "36585081",
+        "label": "holiday stuffing",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "87540057",
+              "recipe_name": "holiday stuffing"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "1": "Vegetarian"
+        },
+        "ordered_cor_icon": {
+          "0001-0001": {
+            "id": "1",
+            "label": "Vegetarian"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10276",
+        "station": "<strong>@rosies favorites</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "110",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "1.8",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "9",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "5",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "60",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "220",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "6",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "< 1",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "1",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "3",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
       "36951694": {
         "id": "36951694",
         "label": "shredded barbecue beef",
@@ -61207,14 +61777,14 @@
         "sub_station_order": "",
         "monotony": {}
       },
-      "36900883": {
-        "id": "36900883",
-        "label": "mango basil agua fresca",
+      "37033804": {
+        "id": "37033804",
+        "label": "steamed corn",
         "recipes": {
           "entrees": [
             {
-              "recipe_id": "84483049",
-              "recipe_name": "mango basil agua fresca"
+              "recipe_id": "70557906",
+              "recipe_name": "steamed corn"
             }
           ],
           "sides": []
@@ -61252,22 +61822,22 @@
         "rating": "",
         "connector": "",
         "options": [],
-        "station_id": "10280",
-        "station": "<strong>@spa waters</strong>",
+        "station_id": "10276",
+        "station": "<strong>@rosies favorites</strong>",
         "nutrition_details": {
           "calories": {
             "label": "Calories",
-            "value": "40",
+            "value": "160",
             "unit": ""
           },
           "servingSize": {
             "label": "Serving Size",
-            "value": "11.5",
+            "value": "6.0",
             "unit": "oz"
           },
           "fatContent": {
             "label": "Total Fat",
-            "value": "0",
+            "value": "2.5",
             "unit": "g"
           },
           "saturatedFatContent": {
@@ -61287,27 +61857,27 @@
           },
           "sodiumContent": {
             "label": "Sodium",
-            "value": "10",
+            "value": "0",
             "unit": "mg"
           },
           "carbohydrateContent": {
             "label": "Total Carbohydrate",
-            "value": "10",
+            "value": "36",
             "unit": "g"
           },
           "fiberContent": {
             "label": "Dietary Fiber",
-            "value": "< 1",
+            "value": "4",
             "unit": "g"
           },
           "sugarContent": {
             "label": "Sugars",
-            "value": "9",
+            "value": "8",
             "unit": "g"
           },
           "proteinContent": {
             "label": "Protein",
-            "value": "0",
+            "value": "6",
             "unit": "g"
           }
         },
@@ -61414,6 +61984,117 @@
           "proteinContent": {
             "label": "Protein",
             "value": "1",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36891323": {
+        "id": "36891323",
+        "label": "steamed brown rice",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "70625503",
+              "recipe_name": "steamed brown rice  "
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "4": "Vegan",
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0002-0004": {
+            "id": "4",
+            "label": "Vegan"
+          },
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "12415",
+        "station": "<strong>@global</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "130",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "4.0",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "1",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "0",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "0",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "27",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "1",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "0",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "3",
             "unit": "g"
           }
         },
@@ -61631,6 +62312,228 @@
           "proteinContent": {
             "label": "Protein",
             "value": "4",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "37033771": {
+        "id": "37033771",
+        "label": "steamed green beans",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "74467300",
+              "recipe_name": "steamed green beans"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "4": "Vegan",
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0002-0004": {
+            "id": "4",
+            "label": "Vegan"
+          },
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "12415",
+        "station": "<strong>@global</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "60",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "6.5",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "0.5",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "0",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "0",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "15",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "6",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "7",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "3",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36900883": {
+        "id": "36900883",
+        "label": "mango basil agua fresca",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "84483049",
+              "recipe_name": "mango basil agua fresca"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "4": "Vegan",
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0002-0004": {
+            "id": "4",
+            "label": "Vegan"
+          },
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10280",
+        "station": "<strong>@spa waters</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "40",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "11.5",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "0",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "10",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "10",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "< 1",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "9",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "0",
             "unit": "g"
           }
         },
@@ -61935,105 +62838,6 @@
           "proteinContent": {
             "label": "Protein",
             "value": "13",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36585536": {
-        "id": "36585536",
-        "label": "bourbon molasses chicken",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "48191",
-              "recipe_name": "bourbon molasses chicken"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": [],
-        "ordered_cor_icon": [],
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "10276",
-        "station": "<strong>@rosies favorites</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "410",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "7.1",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "17",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "6",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "95",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "810",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "31",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "0",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "27",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "27",
             "unit": "g"
           }
         },
@@ -62705,18 +63509,10 @@
         "sub_station_order": "",
         "monotony": {}
       },
-      "36585081": {
-        "id": "36585081",
-        "label": "holiday stuffing",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "87540057",
-              "recipe_name": "holiday stuffing"
-            }
-          ],
-          "sides": []
-        },
+      "37033815": {
+        "id": "37033815",
+        "label": "creamy noodle and vegetable",
+        "recipes": null,
         "description": "",
         "short_name": "",
         "raw_cooked": "0",
@@ -62745,98 +63541,29 @@
         "rating": "",
         "connector": "",
         "options": [],
-        "station_id": "10276",
-        "station": "<strong>@rosies favorites</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "110",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "1.8",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "9",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "5",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "60",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "220",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "6",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "< 1",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "1",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "3",
-            "unit": "g"
-          }
-        },
+        "station_id": "10282",
+        "station": "<strong>@kettles</strong>",
+        "nutrition_details": {},
         "ingredients": "",
-        "nutrition_link": "nutrition information",
+        "nutrition_link": "",
         "sub_station_id": "",
         "sub_station": "",
         "sub_station_order": "",
         "monotony": {}
       },
-      "36585887": {
-        "id": "36585887",
-        "label": "crispy roasted brussels sprouts with carrots",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "86916753",
-              "recipe_name": "crispy roasted brussels sprouts with carrots"
-            }
-          ],
-          "sides": []
-        },
+      "37033834": {
+        "id": "37033834",
+        "label": "soy sesame  chicken and rice",
+        "recipes": null,
         "description": "",
         "short_name": "",
         "raw_cooked": "0",
         "is_rotating": "0",
         "zero_entree": "0",
         "cor_icon": {
-          "4": "Vegan",
           "9": "Made without Gluten-Containing Ingredients"
         },
         "ordered_cor_icon": {
-          "0002-0004": {
-            "id": "4",
-            "label": "Vegan"
-          },
           "0003-0009": {
             "id": "9",
             "label": "Made without Gluten-Containing Ingredients"
@@ -62856,388 +63583,11 @@
         "rating": "",
         "connector": "",
         "options": [],
-        "station_id": "10276",
-        "station": "<strong>@rosies favorites</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "110",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "9.1",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "2",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "0",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "990",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "22",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "7",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "4",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "7",
-            "unit": "g"
-          }
-        },
+        "station_id": "10282",
+        "station": "<strong>@kettles</strong>",
+        "nutrition_details": {},
         "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36891318": {
-        "id": "36891318",
-        "label": "cajun chicken and sausage stew",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "87541807",
-              "recipe_name": "cajun chicken and sausage stew"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": [],
-        "ordered_cor_icon": [],
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "12415",
-        "station": "<strong>@global</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "260",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "12.0",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "13",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "4",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "110",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "300",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "15",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "4",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "7",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "23",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36891323": {
-        "id": "36891323",
-        "label": "steamed brown rice",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "70625503",
-              "recipe_name": "steamed brown rice  "
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "4": "Vegan",
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0002-0004": {
-            "id": "4",
-            "label": "Vegan"
-          },
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "12415",
-        "station": "<strong>@global</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "130",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "4.0",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "1",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "0",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "0",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "27",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "1",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "0",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "3",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36891327": {
-        "id": "36891327",
-        "label": "roasted green beans",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "81713623",
-              "recipe_name": "roasted green beans"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "4": "Vegan",
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0002-0004": {
-            "id": "4",
-            "label": "Vegan"
-          },
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "12415",
-        "station": "<strong>@global</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "50",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "3.4",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "2.5",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "0",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "90",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "7",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "3",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "3",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "2",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
+        "nutrition_link": "",
         "sub_station_id": "",
         "sub_station": "",
         "sub_station_order": "",
@@ -81297,26 +81647,17 @@
         "sub_station_order": "14",
         "monotony": {}
       },
-      "36653631": {
-        "id": "36653631",
-        "label": "adobe pulled pork",
+      "36960260": {
+        "id": "36960260",
+        "label": "honey roasted bone in turkey",
         "recipes": {
           "entrees": [
             {
-              "recipe_id": "85920159",
-              "recipe_name": "adobe pulled pork"
+              "recipe_id": "83520282",
+              "recipe_name": " honey roasted turkey "
             }
           ],
-          "sides": [
-            {
-              "recipe_id": "81178038",
-              "recipe_name": "pepperjack cheese"
-            },
-            {
-              "recipe_id": "70833919",
-              "recipe_name": "add chipotle sour cream"
-            }
-          ]
+          "sides": []
         },
         "description": "",
         "short_name": "",
@@ -81344,162 +81685,29 @@
         "tier3": 0,
         "tier": 1,
         "rating": "",
-        "connector": "with",
-        "options": {
-          "label": "sides",
-          "type": "items",
-          "values": [
-            {
-              "id": "81178038",
-              "label": "pepperjack cheese",
-              "description": null,
-              "nutrition": {},
-              "side_nutrition_details": {
-                "calories": {
-                  "label": "Calories",
-                  "value": "110",
-                  "unit": ""
-                },
-                "servingSize": {
-                  "label": "Serving Size",
-                  "value": "1.0",
-                  "unit": "oz"
-                },
-                "saturatedFatContent": {
-                  "label": "Saturated Fat",
-                  "value": "5g",
-                  "unit": "g"
-                },
-                "transFatContent": {
-                  "label": "Trans Fat",
-                  "value": "0g",
-                  "unit": "g"
-                },
-                "cholesterolContent": {
-                  "label": "Cholesterol",
-                  "value": "25mg",
-                  "unit": "mg"
-                },
-                "sodiumContent": {
-                  "label": "Sodium",
-                  "value": "170mg",
-                  "unit": "mg"
-                },
-                "carbohydrateContent": {
-                  "label": "Total Carbohydrate",
-                  "value": "0g",
-                  "unit": "g"
-                },
-                "fiberContent": {
-                  "label": "Dietary Fiber",
-                  "value": "0g",
-                  "unit": "g"
-                },
-                "sugarContent": {
-                  "label": "Sugars",
-                  "value": "0g",
-                  "unit": "g"
-                },
-                "proteinContent": {
-                  "label": "Protein",
-                  "value": "7g",
-                  "unit": "g"
-                },
-                "fatContent": {
-                  "label": "Total Fat",
-                  "value": "9g",
-                  "unit": "g"
-                }
-              },
-              "ingredients": ""
-            },
-            {
-              "id": "70833919",
-              "label": "add chipotle sour cream",
-              "description": null,
-              "nutrition": {},
-              "side_nutrition_details": {
-                "calories": {
-                  "label": "Calories",
-                  "value": "25",
-                  "unit": ""
-                },
-                "servingSize": {
-                  "label": "Serving Size",
-                  "value": "0.6",
-                  "unit": "oz"
-                },
-                "saturatedFatContent": {
-                  "label": "Saturated Fat",
-                  "value": "1g",
-                  "unit": "g"
-                },
-                "transFatContent": {
-                  "label": "Trans Fat",
-                  "value": "0g",
-                  "unit": "g"
-                },
-                "cholesterolContent": {
-                  "label": "Cholesterol",
-                  "value": "5mg",
-                  "unit": "mg"
-                },
-                "sodiumContent": {
-                  "label": "Sodium",
-                  "value": "20mg",
-                  "unit": "mg"
-                },
-                "carbohydrateContent": {
-                  "label": "Total Carbohydrate",
-                  "value": "1g",
-                  "unit": "g"
-                },
-                "fiberContent": {
-                  "label": "Dietary Fiber",
-                  "value": "0g",
-                  "unit": "g"
-                },
-                "sugarContent": {
-                  "label": "Sugars",
-                  "value": "0g",
-                  "unit": "g"
-                },
-                "proteinContent": {
-                  "label": "Protein",
-                  "value": "0g",
-                  "unit": "g"
-                },
-                "fatContent": {
-                  "label": "Total Fat",
-                  "value": "2.5g",
-                  "unit": "g"
-                }
-              },
-              "ingredients": ""
-            }
-          ]
-        },
-        "station_id": "10277",
-        "station": "<strong>@sizzle</strong>",
+        "connector": "",
+        "options": [],
+        "station_id": "10276",
+        "station": "<strong>@rosies favorites</strong>",
         "nutrition_details": {
           "calories": {
             "label": "Calories",
-            "value": "440",
+            "value": "300",
             "unit": ""
           },
           "servingSize": {
             "label": "Serving Size",
-            "value": "6.7",
+            "value": "6.6",
             "unit": "oz"
           },
           "fatContent": {
             "label": "Total Fat",
-            "value": "28",
+            "value": "7",
             "unit": "g"
           },
           "saturatedFatContent": {
             "label": "Saturated Fat",
-            "value": "13",
+            "value": "2.5",
             "unit": "g"
           },
           "transFatContent": {
@@ -81509,32 +81717,249 @@
           },
           "cholesterolContent": {
             "label": "Cholesterol",
-            "value": "160",
+            "value": "170",
             "unit": "mg"
           },
           "sodiumContent": {
             "label": "Sodium",
-            "value": "430",
+            "value": "710",
             "unit": "mg"
           },
           "carbohydrateContent": {
             "label": "Total Carbohydrate",
-            "value": "4",
+            "value": "12",
             "unit": "g"
           },
           "fiberContent": {
             "label": "Dietary Fiber",
-            "value": "< 1",
+            "value": "3",
             "unit": "g"
           },
           "sugarContent": {
             "label": "Sugars",
-            "value": "1",
+            "value": "7",
             "unit": "g"
           },
           "proteinContent": {
             "label": "Protein",
-            "value": "42",
+            "value": "49",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "37051629": {
+        "id": "37051629",
+        "label": "italian beef",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "82611932",
+              "recipe_name": "italian beef"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10277",
+        "station": "<strong>@sizzle</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "280",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "6.3",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "13",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "5",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "110",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "760",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "1",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "0",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "0",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "37",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36960269": {
+        "id": "36960269",
+        "label": "creamy boursin mashed potatoes",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "84559639",
+              "recipe_name": "creamy boursin mashed potatoes"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "1": "Vegetarian",
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0001-0001": {
+            "id": "1",
+            "label": "Vegetarian"
+          },
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "10276",
+        "station": "<strong>@rosies favorites</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "330",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "6.7",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "23",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "14",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "70",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "890",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "27",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "2",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "4",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "6",
             "unit": "g"
           }
         },
@@ -81656,14 +82081,14 @@
         "sub_station_order": "",
         "monotony": {}
       },
-      "36653633": {
-        "id": "36653633",
-        "label": "steamed fresh broccoli",
+      "37045345": {
+        "id": "37045345",
+        "label": "steamed peas",
         "recipes": {
           "entrees": [
             {
-              "recipe_id": "70629634",
-              "recipe_name": "steamed fresh broccoli "
+              "recipe_id": "76503712",
+              "recipe_name": "steamed peas"
             }
           ],
           "sides": []
@@ -81706,12 +82131,12 @@
         "nutrition_details": {
           "calories": {
             "label": "Calories",
-            "value": "45",
+            "value": "70",
             "unit": ""
           },
           "servingSize": {
             "label": "Serving Size",
-            "value": "4.5",
+            "value": "3.0",
             "unit": "oz"
           },
           "fatContent": {
@@ -81736,12 +82161,340 @@
           },
           "sodiumContent": {
             "label": "Sodium",
-            "value": "40",
+            "value": "60",
             "unit": "mg"
           },
           "carbohydrateContent": {
             "label": "Total Carbohydrate",
-            "value": "8",
+            "value": "12",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "4",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "4",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "4",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36892710": {
+        "id": "36892710",
+        "label": "thai red coconut chicken curry",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "76946685",
+              "recipe_name": "thai red coconut chicken curry"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "12415",
+        "station": "<strong>@global</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "260",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "10.3",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "9",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "3",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "100",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "220",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "24",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "4",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "14",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "21",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36892718": {
+        "id": "36892718",
+        "label": "basmati rice",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "33360.4",
+              "recipe_name": "basmati rice"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "4": "Vegan",
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0002-0004": {
+            "id": "4",
+            "label": "Vegan"
+          },
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "12415",
+        "station": "<strong>@global</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "170",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "5.8",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "0",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "5",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "37",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "< 1",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
+            "value": "0",
+            "unit": "g"
+          },
+          "proteinContent": {
+            "label": "Protein",
+            "value": "3",
+            "unit": "g"
+          }
+        },
+        "ingredients": "",
+        "nutrition_link": "nutrition information",
+        "sub_station_id": "",
+        "sub_station": "",
+        "sub_station_order": "",
+        "monotony": {}
+      },
+      "36892732": {
+        "id": "36892732",
+        "label": "steamed green beans",
+        "recipes": {
+          "entrees": [
+            {
+              "recipe_id": "73884700",
+              "recipe_name": "steamed green beans"
+            }
+          ],
+          "sides": []
+        },
+        "description": "",
+        "short_name": "",
+        "raw_cooked": "0",
+        "is_rotating": "0",
+        "zero_entree": "0",
+        "cor_icon": {
+          "4": "Vegan",
+          "9": "Made without Gluten-Containing Ingredients"
+        },
+        "ordered_cor_icon": {
+          "0002-0004": {
+            "id": "4",
+            "label": "Vegan"
+          },
+          "0003-0009": {
+            "id": "9",
+            "label": "Made without Gluten-Containing Ingredients"
+          }
+        },
+        "nextepid": null,
+        "price": "",
+        "sizes": [],
+        "nutrition": {
+          "kcal": "",
+          "well_being": "",
+          "well_being_image": ""
+        },
+        "special": 1,
+        "tier3": 0,
+        "tier": 1,
+        "rating": "",
+        "connector": "",
+        "options": [],
+        "station_id": "12415",
+        "station": "<strong>@global</strong>",
+        "nutrition_details": {
+          "calories": {
+            "label": "Calories",
+            "value": "30",
+            "unit": ""
+          },
+          "servingSize": {
+            "label": "Serving Size",
+            "value": "3.0",
+            "unit": "oz"
+          },
+          "fatContent": {
+            "label": "Total Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "saturatedFatContent": {
+            "label": "Saturated Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "transFatContent": {
+            "label": "Trans Fat",
+            "value": "0",
+            "unit": "g"
+          },
+          "cholesterolContent": {
+            "label": "Cholesterol",
+            "value": "0",
+            "unit": "mg"
+          },
+          "sodiumContent": {
+            "label": "Sodium",
+            "value": "0",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "7",
             "unit": "g"
           },
           "fiberContent": {
@@ -81751,12 +82504,12 @@
           },
           "sugarContent": {
             "label": "Sugars",
-            "value": "2",
+            "value": "3",
             "unit": "g"
           },
           "proteinContent": {
             "label": "Protein",
-            "value": "4",
+            "value": "2",
             "unit": "g"
           }
         },
@@ -82423,120 +83176,14 @@
         "sub_station_order": "",
         "monotony": {}
       },
-      "36892710": {
-        "id": "36892710",
-        "label": "thai red coconut chicken curry",
+      "37050034": {
+        "id": "37050034",
+        "label": "steamed carrot",
         "recipes": {
           "entrees": [
             {
-              "recipe_id": "76946685",
-              "recipe_name": "thai red coconut chicken curry"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "12415",
-        "station": "<strong>@global</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "260",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "10.3",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "9",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "3",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "100",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "220",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "24",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "4",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "14",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "21",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36892718": {
-        "id": "36892718",
-        "label": "basmati rice",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "33360.4",
-              "recipe_name": "basmati rice"
+              "recipe_id": "86238293",
+              "recipe_name": "steamed carrot"
             }
           ],
           "sides": []
@@ -82574,17 +83221,17 @@
         "rating": "",
         "connector": "",
         "options": [],
-        "station_id": "12415",
-        "station": "<strong>@global</strong>",
+        "station_id": "10276",
+        "station": "<strong>@rosies favorites</strong>",
         "nutrition_details": {
           "calories": {
             "label": "Calories",
-            "value": "170",
+            "value": "45",
             "unit": ""
           },
           "servingSize": {
             "label": "Serving Size",
-            "value": "5.8",
+            "value": "4.0",
             "unit": "oz"
           },
           "fatContent": {
@@ -82609,355 +83256,27 @@
           },
           "sodiumContent": {
             "label": "Sodium",
+            "value": "80",
+            "unit": "mg"
+          },
+          "carbohydrateContent": {
+            "label": "Total Carbohydrate",
+            "value": "11",
+            "unit": "g"
+          },
+          "fiberContent": {
+            "label": "Dietary Fiber",
+            "value": "3",
+            "unit": "g"
+          },
+          "sugarContent": {
+            "label": "Sugars",
             "value": "5",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "37",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "< 1",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "0",
             "unit": "g"
           },
           "proteinContent": {
             "label": "Protein",
-            "value": "3",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36892732": {
-        "id": "36892732",
-        "label": "steamed green beans",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "73884700",
-              "recipe_name": "steamed green beans"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "4": "Vegan",
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0002-0004": {
-            "id": "4",
-            "label": "Vegan"
-          },
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "12415",
-        "station": "<strong>@global</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "30",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "3.0",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "0",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "0",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "7",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "3",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "3",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "2",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36960260": {
-        "id": "36960260",
-        "label": "honey roasted bone in turkey",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "83520282",
-              "recipe_name": " honey roasted turkey "
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "10276",
-        "station": "<strong>@rosies favorites</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "300",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "6.6",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "7",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "2.5",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "170",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "710",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "12",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "3",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "7",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "49",
-            "unit": "g"
-          }
-        },
-        "ingredients": "",
-        "nutrition_link": "nutrition information",
-        "sub_station_id": "",
-        "sub_station": "",
-        "sub_station_order": "",
-        "monotony": {}
-      },
-      "36960269": {
-        "id": "36960269",
-        "label": "creamy boursin mashed potatoes",
-        "recipes": {
-          "entrees": [
-            {
-              "recipe_id": "84559639",
-              "recipe_name": "creamy boursin mashed potatoes"
-            }
-          ],
-          "sides": []
-        },
-        "description": "",
-        "short_name": "",
-        "raw_cooked": "0",
-        "is_rotating": "0",
-        "zero_entree": "0",
-        "cor_icon": {
-          "1": "Vegetarian",
-          "9": "Made without Gluten-Containing Ingredients"
-        },
-        "ordered_cor_icon": {
-          "0001-0001": {
-            "id": "1",
-            "label": "Vegetarian"
-          },
-          "0003-0009": {
-            "id": "9",
-            "label": "Made without Gluten-Containing Ingredients"
-          }
-        },
-        "nextepid": null,
-        "price": "",
-        "sizes": [],
-        "nutrition": {
-          "kcal": "",
-          "well_being": "",
-          "well_being_image": ""
-        },
-        "special": 1,
-        "tier3": 0,
-        "tier": 1,
-        "rating": "",
-        "connector": "",
-        "options": [],
-        "station_id": "10276",
-        "station": "<strong>@rosies favorites</strong>",
-        "nutrition_details": {
-          "calories": {
-            "label": "Calories",
-            "value": "330",
-            "unit": ""
-          },
-          "servingSize": {
-            "label": "Serving Size",
-            "value": "6.7",
-            "unit": "oz"
-          },
-          "fatContent": {
-            "label": "Total Fat",
-            "value": "23",
-            "unit": "g"
-          },
-          "saturatedFatContent": {
-            "label": "Saturated Fat",
-            "value": "14",
-            "unit": "g"
-          },
-          "transFatContent": {
-            "label": "Trans Fat",
-            "value": "0",
-            "unit": "g"
-          },
-          "cholesterolContent": {
-            "label": "Cholesterol",
-            "value": "70",
-            "unit": "mg"
-          },
-          "sodiumContent": {
-            "label": "Sodium",
-            "value": "890",
-            "unit": "mg"
-          },
-          "carbohydrateContent": {
-            "label": "Total Carbohydrate",
-            "value": "27",
-            "unit": "g"
-          },
-          "fiberContent": {
-            "label": "Dietary Fiber",
-            "value": "2",
-            "unit": "g"
-          },
-          "sugarContent": {
-            "label": "Sugars",
-            "value": "4",
-            "unit": "g"
-          },
-          "proteinContent": {
-            "label": "Protein",
-            "value": "6",
+            "value": "1",
             "unit": "g"
           }
         },
@@ -82989,7 +83308,7 @@
             "items": [
               "36837568",
               "36837575",
-              "36837576",
+              "37033213",
               "36837594",
               "36837578",
               "5216794",
@@ -83055,6 +83374,7 @@
             "items": [
               "36900809",
               "36900814",
+              "37032418",
               "36838515",
               "36991174",
               "5423069",
@@ -83296,7 +83616,7 @@
             "items": [
               "36891318",
               "36891323",
-              "36891327"
+              "37033771"
             ]
           },
           {
@@ -83350,7 +83670,7 @@
             "items": [
               "36585536",
               "36585081",
-              "36585887"
+              "37033804"
             ]
           },
           {
@@ -83372,6 +83692,19 @@
               "5423111",
               "5423113",
               "5423115"
+            ]
+          },
+          {
+            "order_id": "0008-10282",
+            "id": "10282",
+            "label": "kettles",
+            "price": "",
+            "note": "",
+            "soup": 0,
+            "image": "",
+            "items": [
+              "37033815",
+              "37033834"
             ]
           },
           {
@@ -83751,9 +84084,9 @@
             "image": "",
             "items": [
               "36900822",
-              "36653631",
+              "37051629",
               "37031626",
-              "36653633",
+              "37045345",
               "5215904",
               "5215853",
               "5423068",
@@ -83791,7 +84124,8 @@
             "image": "",
             "items": [
               "36960260",
-              "36960269"
+              "36960269",
+              "37050034"
             ]
           },
           {
